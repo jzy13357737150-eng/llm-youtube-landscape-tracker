@@ -73,7 +73,7 @@
       "evaluation",
       "rag",
       "coding",
-      "open-source models"
+      "tutorial"
     ],
     "dominantFormats": [
       "analysis",
@@ -102,13 +102,13 @@
         ]
       },
       {
-        "slug": "hugging-face",
-        "name": "Hugging Face",
+        "slug": "the-ai-advantage",
+        "name": "The AI Advantage",
         "overlapTopics": [
           "agents",
-          "coding",
-          "open-source models",
-          "tutorial"
+          "rag",
+          "tutorial",
+          "closed models"
         ]
       }
     ]
@@ -128,9 +128,9 @@
     "latestThemes": [
       "fine-tuning",
       "open-source models",
-      "tutorial",
       "agents",
-      "coding"
+      "coding",
+      "tutorial"
     ],
     "dominantFormats": [
       "analysis"
@@ -142,8 +142,8 @@
         "overlapTopics": [
           "fine-tuning",
           "open-source models",
-          "tutorial",
-          "agents"
+          "agents",
+          "coding"
         ]
       },
       {
@@ -151,18 +151,18 @@
         "name": "LangChain",
         "overlapTopics": [
           "open-source models",
-          "tutorial",
           "agents",
-          "coding"
+          "coding",
+          "tutorial"
         ]
       },
       {
         "slug": "ibm-technology",
         "name": "IBM Technology",
         "overlapTopics": [
-          "tutorial",
           "agents",
           "coding",
+          "tutorial",
           "prompting"
         ]
       }
@@ -196,18 +196,8 @@
         "name": "LangChain",
         "overlapTopics": [
           "agents",
-          "enterprise ai",
           "rag",
-          "coding"
-        ]
-      },
-      {
-        "slug": "the-ai-advantage",
-        "name": "The AI Advantage",
-        "overlapTopics": [
-          "agents",
-          "rag",
-          "news",
+          "coding",
           "prompting"
         ]
       },
@@ -217,6 +207,15 @@
         "overlapTopics": [
           "agents",
           "rag",
+          "coding",
+          "prompting"
+        ]
+      },
+      {
+        "slug": "hugging-face",
+        "name": "Hugging Face",
+        "overlapTopics": [
+          "agents",
           "coding",
           "prompting"
         ]
@@ -252,16 +251,15 @@
         ]
       },
       {
-        "slug": "the-ai-advantage",
-        "name": "The AI Advantage",
+        "slug": "hugging-face",
+        "name": "Hugging Face",
         "overlapTopics": [
-          "agents",
-          "news"
+          "agents"
         ]
       },
       {
-        "slug": "hugging-face",
-        "name": "Hugging Face",
+        "slug": "langchain",
+        "name": "LangChain",
         "overlapTopics": [
           "agents"
         ]
