@@ -201,18 +201,18 @@
         ]
       },
       {
-        "slug": "the-ai-advantage",
-        "name": "The AI Advantage",
+        "slug": "matt-wolfe",
+        "name": "Matt Wolfe",
         "overlapTopics": [
           "agents",
-          "rag",
-          "tutorial",
-          "prompting"
+          "enterprise ai",
+          "news",
+          "tutorial"
         ]
       },
       {
-        "slug": "andrej-karpathy",
-        "name": "Andrej Karpathy",
+        "slug": "the-ai-advantage",
+        "name": "The AI Advantage",
         "overlapTopics": [
           "agents",
           "rag",
@@ -236,10 +236,14 @@
     "recentVideoCount": 8,
     "latestThemes": [
       "agents",
-      "news"
+      "news",
+      "closed models",
+      "enterprise ai",
+      "evaluation"
     ],
     "dominantFormats": [
-      "analysis"
+      "analysis",
+      "news"
     ],
     "relatedChannels": [
       {
@@ -247,7 +251,9 @@
         "name": "IBM Technology",
         "overlapTopics": [
           "agents",
-          "news"
+          "news",
+          "closed models",
+          "enterprise ai"
         ]
       },
       {
@@ -255,14 +261,19 @@
         "name": "LangChain",
         "overlapTopics": [
           "agents",
-          "news"
+          "news",
+          "evaluation",
+          "tutorial"
         ]
       },
       {
-        "slug": "the-ai-advantage",
-        "name": "The AI Advantage",
+        "slug": "andrej-karpathy",
+        "name": "Andrej Karpathy",
         "overlapTopics": [
-          "agents"
+          "agents",
+          "closed models",
+          "evaluation",
+          "tutorial"
         ]
       }
     ]
