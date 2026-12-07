@@ -48,9 +48,10 @@
         "slug": "hugging-face",
         "name": "Hugging Face",
         "overlapTopics": [
-          "reasoning",
+          "evaluation",
           "coding",
-          "fine-tuning"
+          "fine-tuning",
+          "prompting"
         ]
       }
     ]
@@ -72,12 +73,11 @@
       "evaluation",
       "rag",
       "tutorial",
-      "prompting"
+      "open-source models"
     ],
     "dominantFormats": [
       "analysis",
-      "tutorial",
-      "interview"
+      "tutorial"
     ],
     "relatedChannels": [
       {
@@ -91,23 +91,23 @@
         ]
       },
       {
+        "slug": "hugging-face",
+        "name": "Hugging Face",
+        "overlapTopics": [
+          "agents",
+          "evaluation",
+          "tutorial",
+          "open-source models"
+        ]
+      },
+      {
         "slug": "ibm-technology",
         "name": "IBM Technology",
         "overlapTopics": [
           "agents",
           "rag",
           "tutorial",
-          "prompting"
-        ]
-      },
-      {
-        "slug": "the-ai-advantage",
-        "name": "The AI Advantage",
-        "overlapTopics": [
-          "agents",
-          "rag",
-          "tutorial",
-          "prompting"
+          "coding"
         ]
       }
     ]
@@ -146,20 +146,20 @@
         ]
       },
       {
-        "slug": "ibm-technology",
-        "name": "IBM Technology",
+        "slug": "langchain",
+        "name": "LangChain",
         "overlapTopics": [
-          "fine-tuning",
+          "open-source models",
           "agents",
           "coding",
           "tutorial"
         ]
       },
       {
-        "slug": "langchain",
-        "name": "LangChain",
+        "slug": "ibm-technology",
+        "name": "IBM Technology",
         "overlapTopics": [
-          "open-source models",
+          "fine-tuning",
           "agents",
           "coding",
           "tutorial"
@@ -184,7 +184,7 @@
       "enterprise ai",
       "rag",
       "news",
-      "prompting"
+      "tutorial"
     ],
     "dominantFormats": [
       "analysis"
@@ -195,9 +195,9 @@
         "name": "LangChain",
         "overlapTopics": [
           "agents",
+          "enterprise ai",
           "rag",
-          "news",
-          "prompting"
+          "tutorial"
         ]
       },
       {
@@ -211,13 +211,13 @@
         ]
       },
       {
-        "slug": "the-ai-advantage",
-        "name": "The AI Advantage",
+        "slug": "andrej-karpathy",
+        "name": "Andrej Karpathy",
         "overlapTopics": [
           "agents",
           "rag",
-          "prompting",
-          "tutorial"
+          "tutorial",
+          "coding"
         ]
       }
     ]
@@ -261,7 +261,7 @@
         "name": "LangChain",
         "overlapTopics": [
           "agents",
-          "news",
+          "enterprise ai",
           "evaluation",
           "tutorial"
         ]
@@ -295,12 +295,22 @@
       "automation",
       "prompting",
       "rag",
-      "closed models"
+      "tutorial"
     ],
     "dominantFormats": [
       "analysis"
     ],
     "relatedChannels": [
+      {
+        "slug": "langchain",
+        "name": "LangChain",
+        "overlapTopics": [
+          "agents",
+          "prompting",
+          "rag",
+          "tutorial"
+        ]
+      },
       {
         "slug": "ibm-technology",
         "name": "IBM Technology",
@@ -308,22 +318,12 @@
           "agents",
           "prompting",
           "rag",
-          "closed models"
+          "tutorial"
         ]
       },
       {
         "slug": "andrej-karpathy",
         "name": "Andrej Karpathy",
-        "overlapTopics": [
-          "agents",
-          "prompting",
-          "rag",
-          "closed models"
-        ]
-      },
-      {
-        "slug": "langchain",
-        "name": "LangChain",
         "overlapTopics": [
           "agents",
           "prompting",
