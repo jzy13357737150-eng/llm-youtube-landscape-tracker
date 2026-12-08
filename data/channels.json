@@ -31,7 +31,7 @@
           "reasoning",
           "coding",
           "rag",
-          "fine-tuning"
+          "prompting"
         ]
       },
       {
@@ -159,7 +159,6 @@
         "slug": "ibm-technology",
         "name": "IBM Technology",
         "overlapTopics": [
-          "fine-tuning",
           "agents",
           "coding",
           "tutorial"
@@ -184,7 +183,7 @@
       "enterprise ai",
       "rag",
       "news",
-      "tutorial"
+      "coding"
     ],
     "dominantFormats": [
       "analysis"
@@ -197,17 +196,7 @@
           "agents",
           "enterprise ai",
           "rag",
-          "tutorial"
-        ]
-      },
-      {
-        "slug": "matt-wolfe",
-        "name": "Matt Wolfe",
-        "overlapTopics": [
-          "agents",
-          "enterprise ai",
-          "news",
-          "tutorial"
+          "coding"
         ]
       },
       {
@@ -216,8 +205,17 @@
         "overlapTopics": [
           "agents",
           "rag",
-          "tutorial",
-          "coding"
+          "coding",
+          "prompting"
+        ]
+      },
+      {
+        "slug": "matt-wolfe",
+        "name": "Matt Wolfe",
+        "overlapTopics": [
+          "agents",
+          "enterprise ai",
+          "news"
         ]
       }
     ]
@@ -247,16 +245,6 @@
     ],
     "relatedChannels": [
       {
-        "slug": "langchain",
-        "name": "LangChain",
-        "overlapTopics": [
-          "agents",
-          "closed models",
-          "enterprise ai",
-          "evaluation"
-        ]
-      },
-      {
         "slug": "ibm-technology",
         "name": "IBM Technology",
         "overlapTopics": [
@@ -264,6 +252,16 @@
           "news",
           "closed models",
           "enterprise ai"
+        ]
+      },
+      {
+        "slug": "langchain",
+        "name": "LangChain",
+        "overlapTopics": [
+          "agents",
+          "closed models",
+          "enterprise ai",
+          "evaluation"
         ]
       },
       {
