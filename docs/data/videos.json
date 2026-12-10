@@ -1,5 +1,117 @@
 [
   {
+    "id": "-wBg-FJt6VM",
+    "videoId": "-wBg-FJt6VM",
+    "channelSlug": "langchain",
+    "channelName": "LangChain",
+    "channelCategory": "developer-tools",
+    "title": "What If Adding a Teammate Was As Easy As Writing a Job Description?",
+    "url": "https://www.youtube.com/watch?v=-wBg-FJt6VM",
+    "thumbnailUrl": "https://i2.ytimg.com/vi/-wBg-FJt6VM/hqdefault.jpg",
+    "publishedAt": "2026-12-09T21:04:03+00:00",
+    "speaker": "LangChain",
+    "guests": [],
+    "primaryTopics": [
+      "agents",
+      "rag",
+      "evaluation",
+      "tutorial"
+    ],
+    "secondaryTopics": [],
+    "modelsMentioned": [
+      "langchain"
+    ],
+    "summary": "The Crew is a set of four agents that live in a team's Slack, built with LangSmith Managed Agents. Scout, the marketing agent, posts a weekly competitor roundup, and Pip, the product agent, tidies the backlog and suggests priorities for the sprint.",
+    "stance": "analysis",
+    "transcriptSource": "none",
+    "transcriptStatus": "disabled",
+    "transcriptSnippet": "",
+    "summarySource": "heuristic-metadata",
+    "processingStatus": "partial",
+    "notes": "Captions are disabled for this video.",
+    "relatedChannels": [
+      {
+        "slug": "andrej-karpathy",
+        "name": "Andrej Karpathy",
+        "overlapTopics": [
+          "agents",
+          "rag",
+          "evaluation",
+          "tutorial"
+        ]
+      },
+      {
+        "slug": "matt-wolfe",
+        "name": "Matt Wolfe",
+        "overlapTopics": [
+          "agents",
+          "evaluation",
+          "tutorial"
+        ]
+      },
+      {
+        "slug": "ibm-technology",
+        "name": "IBM Technology",
+        "overlapTopics": [
+          "agents",
+          "rag",
+          "tutorial"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tFy9VPSs1Xw",
+    "videoId": "tFy9VPSs1Xw",
+    "channelSlug": "matt-wolfe",
+    "channelName": "Matt Wolfe",
+    "channelCategory": "creator-news",
+    "title": "Honest review of the \"most realistic\" AI ever...",
+    "url": "https://www.youtube.com/shorts/tFy9VPSs1Xw",
+    "thumbnailUrl": "https://i1.ytimg.com/vi/tFy9VPSs1Xw/hqdefault.jpg",
+    "publishedAt": "2026-12-09T20:00:15+00:00",
+    "speaker": "Matt Wolfe",
+    "guests": [],
+    "primaryTopics": [
+      "agents",
+      "news"
+    ],
+    "secondaryTopics": [],
+    "modelsMentioned": [],
+    "summary": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Instagram: https://instagram.com/mr.eflow 🧵 Threads: https://www.threads.net/@mr.eflow 🟦...",
+    "stance": "analysis",
+    "transcriptSource": "none",
+    "transcriptStatus": "error",
+    "transcriptSnippet": "",
+    "summarySource": "heuristic-metadata",
+    "processingStatus": "partial",
+    "notes": "[YoutubeTranscript] 🚨 Impossible to retrieve Youtube video ID.",
+    "relatedChannels": [
+      {
+        "slug": "ibm-technology",
+        "name": "IBM Technology",
+        "overlapTopics": [
+          "agents",
+          "news"
+        ]
+      },
+      {
+        "slug": "langchain",
+        "name": "LangChain",
+        "overlapTopics": [
+          "agents"
+        ]
+      },
+      {
+        "slug": "the-ai-advantage",
+        "name": "The AI Advantage",
+        "overlapTopics": [
+          "agents"
+        ]
+      }
+    ]
+  },
+  {
     "id": "-sltx43yKww",
     "videoId": "-sltx43yKww",
     "channelSlug": "langchain",
@@ -69,7 +181,7 @@
     "channelSlug": "matt-wolfe",
     "channelName": "Matt Wolfe",
     "channelCategory": "creator-news",
-    "title": "Wild AI Breakthroughs That Flew Under The Radar",
+    "title": "Sneaky AI Breakthroughs Everybody Missed",
     "url": "https://www.youtube.com/watch?v=Bf2pAcn394M",
     "thumbnailUrl": "https://i3.ytimg.com/vi/Bf2pAcn394M/hqdefault.jpg",
     "publishedAt": "2026-12-09T15:30:31+00:00",
@@ -1496,67 +1608,6 @@
     ]
   },
   {
-    "id": "CU8NG25nSLQ",
-    "videoId": "CU8NG25nSLQ",
-    "channelSlug": "langchain",
-    "channelName": "LangChain",
-    "channelCategory": "developer-tools",
-    "title": "Should You Build Your Own GTM Agent? Answered in 65 Seconds",
-    "url": "https://www.youtube.com/shorts/CU8NG25nSLQ",
-    "thumbnailUrl": "https://i4.ytimg.com/vi/CU8NG25nSLQ/hqdefault.jpg",
-    "publishedAt": "2026-12-03T16:07:03+00:00",
-    "speaker": "LangChain",
-    "guests": [],
-    "primaryTopics": [
-      "agents",
-      "rag",
-      "evaluation",
-      "tutorial"
-    ],
-    "secondaryTopics": [],
-    "modelsMentioned": [
-      "langchain"
-    ],
-    "summary": "Danny Lambert, who leads GTM engineering at LangChain, tells Julia Schottenstein when a company should build its own GTM agent. He'd want strong engineers with room to experiment and a business growing fast enough to need it, and he thinks a slower-growing company may do better starting with something off the shelf.",
-    "stance": "tutorial",
-    "transcriptSource": "none",
-    "transcriptStatus": "error",
-    "transcriptSnippet": "",
-    "summarySource": "heuristic-metadata",
-    "processingStatus": "partial",
-    "notes": "[YoutubeTranscript] 🚨 Impossible to retrieve Youtube video ID.",
-    "relatedChannels": [
-      {
-        "slug": "andrej-karpathy",
-        "name": "Andrej Karpathy",
-        "overlapTopics": [
-          "agents",
-          "rag",
-          "evaluation",
-          "tutorial"
-        ]
-      },
-      {
-        "slug": "matt-wolfe",
-        "name": "Matt Wolfe",
-        "overlapTopics": [
-          "agents",
-          "evaluation",
-          "tutorial"
-        ]
-      },
-      {
-        "slug": "ibm-technology",
-        "name": "IBM Technology",
-        "overlapTopics": [
-          "agents",
-          "rag",
-          "tutorial"
-        ]
-      }
-    ]
-  },
-  {
     "id": "XLluTk3LyKY",
     "videoId": "XLluTk3LyKY",
     "channelSlug": "matt-wolfe",
@@ -2129,57 +2180,6 @@
       {
         "slug": "matt-wolfe",
         "name": "Matt Wolfe",
-        "overlapTopics": [
-          "agents"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "4omPdu3mAEE",
-    "videoId": "4omPdu3mAEE",
-    "channelSlug": "matt-wolfe",
-    "channelName": "Matt Wolfe",
-    "channelCategory": "creator-news",
-    "title": "Get Your Uber Eats Via Drone",
-    "url": "https://www.youtube.com/shorts/4omPdu3mAEE",
-    "thumbnailUrl": "https://i1.ytimg.com/vi/4omPdu3mAEE/hqdefault.jpg",
-    "publishedAt": "2026-11-27T01:01:54+00:00",
-    "speaker": "Matt Wolfe",
-    "guests": [],
-    "primaryTopics": [
-      "agents",
-      "news"
-    ],
-    "secondaryTopics": [],
-    "modelsMentioned": [],
-    "summary": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Instagram: https://instagram.com/mr.eflow 🧵 Threads: https://www.threads.net/@mr.eflow 🟦...",
-    "stance": "analysis",
-    "transcriptSource": "none",
-    "transcriptStatus": "error",
-    "transcriptSnippet": "",
-    "summarySource": "heuristic-metadata",
-    "processingStatus": "partial",
-    "notes": "[YoutubeTranscript] 🚨 Impossible to retrieve Youtube video ID.",
-    "relatedChannels": [
-      {
-        "slug": "ibm-technology",
-        "name": "IBM Technology",
-        "overlapTopics": [
-          "agents",
-          "news"
-        ]
-      },
-      {
-        "slug": "langchain",
-        "name": "LangChain",
-        "overlapTopics": [
-          "agents"
-        ]
-      },
-      {
-        "slug": "the-ai-advantage",
-        "name": "The AI Advantage",
         "overlapTopics": [
           "agents"
         ]
