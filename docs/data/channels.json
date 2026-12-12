@@ -14,14 +14,14 @@
     "latestThemes": [
       "reasoning",
       "evaluation",
-      "coding",
       "rag",
+      "coding",
       "fine-tuning"
     ],
     "dominantFormats": [
-      "analysis",
       "interview",
-      "tutorial"
+      "tutorial",
+      "analysis"
     ],
     "relatedChannels": [
       {
@@ -29,8 +29,8 @@
         "name": "IBM Technology",
         "overlapTopics": [
           "reasoning",
-          "coding",
           "rag",
+          "coding",
           "prompting"
         ]
       },
@@ -49,8 +49,8 @@
         "name": "LangChain",
         "overlapTopics": [
           "evaluation",
-          "coding",
-          "rag"
+          "rag",
+          "coding"
         ]
       }
     ]
@@ -301,8 +301,8 @@
     ],
     "relatedChannels": [
       {
-        "slug": "ibm-technology",
-        "name": "IBM Technology",
+        "slug": "andrej-karpathy",
+        "name": "Andrej Karpathy",
         "overlapTopics": [
           "agents",
           "automation",
@@ -311,13 +311,13 @@
         ]
       },
       {
-        "slug": "andrej-karpathy",
-        "name": "Andrej Karpathy",
+        "slug": "ibm-technology",
+        "name": "IBM Technology",
         "overlapTopics": [
           "agents",
+          "automation",
           "prompting",
-          "rag",
-          "closed models"
+          "rag"
         ]
       },
       {
