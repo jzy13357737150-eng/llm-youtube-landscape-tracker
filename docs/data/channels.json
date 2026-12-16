@@ -35,12 +35,12 @@
         ]
       },
       {
-        "slug": "the-ai-advantage",
-        "name": "The AI Advantage",
+        "slug": "langchain",
+        "name": "LangChain",
         "overlapTopics": [
+          "evaluation",
           "rag",
-          "coding",
-          "prompting"
+          "coding"
         ]
       },
       {
@@ -90,13 +90,13 @@
         ]
       },
       {
-        "slug": "hugging-face",
-        "name": "Hugging Face",
+        "slug": "matt-wolfe",
+        "name": "Matt Wolfe",
         "overlapTopics": [
           "agents",
-          "evaluation",
+          "rag",
           "tutorial",
-          "coding"
+          "closed models"
         ]
       },
       {
@@ -180,8 +180,8 @@
     "latestThemes": [
       "agents",
       "enterprise ai",
-      "news",
       "rag",
+      "news",
       "coding"
     ],
     "dominantFormats": [
@@ -193,8 +193,18 @@
         "name": "The AI Advantage",
         "overlapTopics": [
           "agents",
-          "news",
           "rag",
+          "news",
+          "coding"
+        ]
+      },
+      {
+        "slug": "langchain",
+        "name": "LangChain",
+        "overlapTopics": [
+          "agents",
+          "rag",
+          "news",
           "coding"
         ]
       },
@@ -205,16 +215,7 @@
           "agents",
           "rag",
           "coding",
-          "prompting"
-        ]
-      },
-      {
-        "slug": "matt-wolfe",
-        "name": "Matt Wolfe",
-        "overlapTopics": [
-          "agents",
-          "news",
-          "rag"
+          "automation"
         ]
       }
     ]
@@ -234,9 +235,9 @@
     "latestThemes": [
       "agents",
       "news",
-      "closed models",
       "tutorial",
-      "rag"
+      "closed models",
+      "voice ai"
     ],
     "dominantFormats": [
       "analysis",
@@ -248,19 +249,19 @@
         "name": "Andrej Karpathy",
         "overlapTopics": [
           "agents",
-          "closed models",
           "tutorial",
-          "rag"
+          "closed models",
+          "voice ai"
         ]
       },
       {
-        "slug": "the-ai-advantage",
-        "name": "The AI Advantage",
+        "slug": "langchain",
+        "name": "LangChain",
         "overlapTopics": [
           "agents",
           "news",
-          "closed models",
-          "rag"
+          "tutorial",
+          "closed models"
         ]
       },
       {
@@ -270,7 +271,7 @@
           "agents",
           "news",
           "tutorial",
-          "rag"
+          "prompting"
         ]
       }
     ]
@@ -319,13 +320,13 @@
         ]
       },
       {
-        "slug": "langchain",
-        "name": "LangChain",
+        "slug": "matt-wolfe",
+        "name": "Matt Wolfe",
         "overlapTopics": [
           "agents",
+          "prompting",
           "rag",
-          "closed models",
-          "coding"
+          "closed models"
         ]
       }
     ]
