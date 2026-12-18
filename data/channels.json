@@ -238,16 +238,15 @@
       "news",
       "tutorial",
       "closed models",
-      "voice ai"
+      "prompting"
     ],
     "dominantFormats": [
-      "analysis",
-      "news"
+      "analysis"
     ],
     "relatedChannels": [
       {
-        "slug": "langchain",
-        "name": "LangChain",
+        "slug": "the-ai-advantage",
+        "name": "The AI Advantage",
         "overlapTopics": [
           "agents",
           "news",
@@ -256,8 +255,8 @@
         ]
       },
       {
-        "slug": "the-ai-advantage",
-        "name": "The AI Advantage",
+        "slug": "langchain",
+        "name": "LangChain",
         "overlapTopics": [
           "agents",
           "news",
@@ -272,7 +271,7 @@
           "agents",
           "tutorial",
           "closed models",
-          "voice ai"
+          "prompting"
         ]
       }
     ]
@@ -301,16 +300,6 @@
     ],
     "relatedChannels": [
       {
-        "slug": "matt-wolfe",
-        "name": "Matt Wolfe",
-        "overlapTopics": [
-          "agents",
-          "prompting",
-          "closed models",
-          "rag"
-        ]
-      },
-      {
         "slug": "andrej-karpathy",
         "name": "Andrej Karpathy",
         "overlapTopics": [
@@ -318,6 +307,16 @@
           "automation",
           "prompting",
           "closed models"
+        ]
+      },
+      {
+        "slug": "matt-wolfe",
+        "name": "Matt Wolfe",
+        "overlapTopics": [
+          "agents",
+          "prompting",
+          "closed models",
+          "news"
         ]
       },
       {
