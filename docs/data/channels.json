@@ -91,16 +91,6 @@
         ]
       },
       {
-        "slug": "the-ai-advantage",
-        "name": "The AI Advantage",
-        "overlapTopics": [
-          "agents",
-          "rag",
-          "tutorial",
-          "closed models"
-        ]
-      },
-      {
         "slug": "ibm-technology",
         "name": "IBM Technology",
         "overlapTopics": [
@@ -108,6 +98,16 @@
           "evaluation",
           "rag",
           "tutorial"
+        ]
+      },
+      {
+        "slug": "the-ai-advantage",
+        "name": "The AI Advantage",
+        "overlapTopics": [
+          "agents",
+          "rag",
+          "tutorial",
+          "closed models"
         ]
       }
     ]
@@ -146,8 +146,8 @@
         ]
       },
       {
-        "slug": "langchain",
-        "name": "LangChain",
+        "slug": "ibm-technology",
+        "name": "IBM Technology",
         "overlapTopics": [
           "open-source models",
           "agents",
@@ -156,13 +156,13 @@
         ]
       },
       {
-        "slug": "ibm-technology",
-        "name": "IBM Technology",
+        "slug": "langchain",
+        "name": "LangChain",
         "overlapTopics": [
+          "open-source models",
           "agents",
           "coding",
-          "tutorial",
-          "evaluation"
+          "tutorial"
         ]
       }
     ]
@@ -184,7 +184,7 @@
       "enterprise ai",
       "rag",
       "news",
-      "prompting"
+      "evaluation"
     ],
     "dominantFormats": [
       "analysis"
@@ -207,7 +207,7 @@
           "agents",
           "rag",
           "news",
-          "coding"
+          "evaluation"
         ]
       },
       {
@@ -216,8 +216,8 @@
         "overlapTopics": [
           "agents",
           "news",
-          "prompting",
-          "coding"
+          "evaluation",
+          "prompting"
         ]
       }
     ]
@@ -257,6 +257,16 @@
         ]
       },
       {
+        "slug": "ibm-technology",
+        "name": "IBM Technology",
+        "overlapTopics": [
+          "agents",
+          "news",
+          "tutorial",
+          "voice ai"
+        ]
+      },
+      {
         "slug": "the-ai-advantage",
         "name": "The AI Advantage",
         "overlapTopics": [
@@ -264,16 +274,6 @@
           "news",
           "tutorial",
           "closed models"
-        ]
-      },
-      {
-        "slug": "andrej-karpathy",
-        "name": "Andrej Karpathy",
-        "overlapTopics": [
-          "agents",
-          "tutorial",
-          "closed models",
-          "voice ai"
         ]
       }
     ]
@@ -322,11 +322,11 @@
         ]
       },
       {
-        "slug": "langchain",
-        "name": "LangChain",
+        "slug": "ibm-technology",
+        "name": "IBM Technology",
         "overlapTopics": [
           "agents",
-          "closed models",
+          "prompting",
           "tutorial",
           "news"
         ]
