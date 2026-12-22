@@ -101,11 +101,11 @@
         ]
       },
       {
-        "slug": "the-ai-advantage",
-        "name": "The AI Advantage",
+        "slug": "matt-wolfe",
+        "name": "Matt Wolfe",
         "overlapTopics": [
           "agents",
-          "rag",
+          "evaluation",
           "tutorial",
           "closed models"
         ]
@@ -156,8 +156,8 @@
         ]
       },
       {
-        "slug": "langchain",
-        "name": "LangChain",
+        "slug": "matt-wolfe",
+        "name": "Matt Wolfe",
         "overlapTopics": [
           "open-source models",
           "agents",
@@ -184,7 +184,7 @@
       "enterprise ai",
       "rag",
       "news",
-      "evaluation"
+      "tutorial"
     ],
     "dominantFormats": [
       "analysis"
@@ -197,6 +197,16 @@
           "agents",
           "rag",
           "news",
+          "tutorial"
+        ]
+      },
+      {
+        "slug": "matt-wolfe",
+        "name": "Matt Wolfe",
+        "overlapTopics": [
+          "agents",
+          "news",
+          "tutorial",
           "evaluation"
         ]
       },
@@ -206,18 +216,8 @@
         "overlapTopics": [
           "agents",
           "news",
-          "evaluation",
-          "prompting"
-        ]
-      },
-      {
-        "slug": "andrej-karpathy",
-        "name": "Andrej Karpathy",
-        "overlapTopics": [
-          "agents",
-          "rag",
-          "evaluation",
-          "prompting"
+          "tutorial",
+          "evaluation"
         ]
       }
     ]
@@ -239,13 +239,33 @@
       "news",
       "tutorial",
       "closed models",
-      "voice ai"
+      "prompting"
     ],
     "dominantFormats": [
       "analysis",
       "news"
     ],
     "relatedChannels": [
+      {
+        "slug": "ibm-technology",
+        "name": "IBM Technology",
+        "overlapTopics": [
+          "agents",
+          "news",
+          "tutorial",
+          "prompting"
+        ]
+      },
+      {
+        "slug": "the-ai-advantage",
+        "name": "The AI Advantage",
+        "overlapTopics": [
+          "agents",
+          "tutorial",
+          "closed models",
+          "prompting"
+        ]
+      },
       {
         "slug": "langchain",
         "name": "LangChain",
@@ -254,26 +274,6 @@
           "news",
           "tutorial",
           "closed models"
-        ]
-      },
-      {
-        "slug": "ibm-technology",
-        "name": "IBM Technology",
-        "overlapTopics": [
-          "agents",
-          "news",
-          "tutorial",
-          "voice ai"
-        ]
-      },
-      {
-        "slug": "andrej-karpathy",
-        "name": "Andrej Karpathy",
-        "overlapTopics": [
-          "agents",
-          "tutorial",
-          "closed models",
-          "voice ai"
         ]
       }
     ]
@@ -312,22 +312,22 @@
         ]
       },
       {
-        "slug": "matt-wolfe",
-        "name": "Matt Wolfe",
-        "overlapTopics": [
-          "agents",
-          "prompting",
-          "closed models",
-          "tutorial"
-        ]
-      },
-      {
         "slug": "ibm-technology",
         "name": "IBM Technology",
         "overlapTopics": [
           "agents",
           "prompting",
           "rag",
+          "tutorial"
+        ]
+      },
+      {
+        "slug": "matt-wolfe",
+        "name": "Matt Wolfe",
+        "overlapTopics": [
+          "agents",
+          "prompting",
+          "closed models",
           "tutorial"
         ]
       }
