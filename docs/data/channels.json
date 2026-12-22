@@ -191,16 +191,6 @@
     ],
     "relatedChannels": [
       {
-        "slug": "the-ai-advantage",
-        "name": "The AI Advantage",
-        "overlapTopics": [
-          "agents",
-          "rag",
-          "news",
-          "prompting"
-        ]
-      },
-      {
         "slug": "langchain",
         "name": "LangChain",
         "overlapTopics": [
@@ -216,6 +206,16 @@
         "overlapTopics": [
           "agents",
           "news",
+          "evaluation",
+          "prompting"
+        ]
+      },
+      {
+        "slug": "andrej-karpathy",
+        "name": "Andrej Karpathy",
+        "overlapTopics": [
+          "agents",
+          "rag",
           "evaluation",
           "prompting"
         ]
@@ -238,8 +238,8 @@
       "agents",
       "news",
       "tutorial",
-      "voice ai",
-      "closed models"
+      "closed models",
+      "voice ai"
     ],
     "dominantFormats": [
       "analysis",
@@ -253,17 +253,7 @@
           "agents",
           "news",
           "tutorial",
-          "voice ai"
-        ]
-      },
-      {
-        "slug": "the-ai-advantage",
-        "name": "The AI Advantage",
-        "overlapTopics": [
-          "agents",
-          "news",
-          "tutorial",
-          "voice ai"
+          "closed models"
         ]
       },
       {
@@ -273,6 +263,16 @@
           "agents",
           "news",
           "tutorial",
+          "voice ai"
+        ]
+      },
+      {
+        "slug": "andrej-karpathy",
+        "name": "Andrej Karpathy",
+        "overlapTopics": [
+          "agents",
+          "tutorial",
+          "closed models",
           "voice ai"
         ]
       }
