@@ -1,5 +1,66 @@
 [
   {
+    "id": "HZSI0NxhhFY",
+    "videoId": "HZSI0NxhhFY",
+    "channelSlug": "ibm-technology",
+    "channelName": "IBM Technology",
+    "channelCategory": "enterprise",
+    "title": "Humans aren't out of the loop yet: 4 AI predictions for 2027",
+    "url": "https://www.youtube.com/watch?v=HZSI0NxhhFY",
+    "thumbnailUrl": "https://i1.ytimg.com/vi/HZSI0NxhhFY/hqdefault.jpg",
+    "publishedAt": "2026-12-25T09:30:28+00:00",
+    "speaker": "IBM Technology",
+    "guests": [],
+    "primaryTopics": [
+      "agents",
+      "rag",
+      "coding",
+      "enterprise ai",
+      "tutorial"
+    ],
+    "secondaryTopics": [],
+    "modelsMentioned": [],
+    "summary": "Visit Mixture of Experts podcast page to get more AI content → https://ibm.biz/~nxBZodh5q What will we trust AI to do in 2027 that we don't today? This week on Mixture of Experts, guest host Aili McConnon is joined by Jessica Nahulan, Deepa Krishnan and Judith Aquino to make their AI predictions for 2027.",
+    "stance": "analysis",
+    "transcriptSource": "none",
+    "transcriptStatus": "disabled",
+    "transcriptSnippet": "",
+    "summarySource": "heuristic-metadata",
+    "processingStatus": "partial",
+    "notes": "Captions are disabled for this video.",
+    "relatedChannels": [
+      {
+        "slug": "langchain",
+        "name": "LangChain",
+        "overlapTopics": [
+          "agents",
+          "rag",
+          "coding",
+          "enterprise ai"
+        ]
+      },
+      {
+        "slug": "andrej-karpathy",
+        "name": "Andrej Karpathy",
+        "overlapTopics": [
+          "agents",
+          "rag",
+          "coding",
+          "tutorial"
+        ]
+      },
+      {
+        "slug": "the-ai-advantage",
+        "name": "The AI Advantage",
+        "overlapTopics": [
+          "agents",
+          "rag",
+          "tutorial"
+        ]
+      }
+    ]
+  },
+  {
     "id": "TDVSP1ragTA",
     "videoId": "TDVSP1ragTA",
     "channelSlug": "ibm-technology",
@@ -1357,16 +1418,6 @@
     "notes": "Captions are disabled for this video.",
     "relatedChannels": [
       {
-        "slug": "ibm-technology",
-        "name": "IBM Technology",
-        "overlapTopics": [
-          "agents",
-          "open-source models",
-          "voice ai",
-          "news"
-        ]
-      },
-      {
         "slug": "langchain",
         "name": "LangChain",
         "overlapTopics": [
@@ -1384,6 +1435,15 @@
           "open-source models",
           "closed models",
           "voice ai"
+        ]
+      },
+      {
+        "slug": "ibm-technology",
+        "name": "IBM Technology",
+        "overlapTopics": [
+          "agents",
+          "open-source models",
+          "news"
         ]
       }
     ]
@@ -1510,70 +1570,6 @@
           "prompting",
           "tutorial",
           "news"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "yvkDQRxMd84",
-    "videoId": "yvkDQRxMd84",
-    "channelSlug": "ibm-technology",
-    "channelName": "IBM Technology",
-    "channelCategory": "enterprise",
-    "title": "OpenAI's Skydive can run your Mac. Should you let it?",
-    "url": "https://www.youtube.com/watch?v=yvkDQRxMd84",
-    "thumbnailUrl": "https://i2.ytimg.com/vi/yvkDQRxMd84/hqdefault.jpg",
-    "publishedAt": "2026-12-18T09:30:10+00:00",
-    "speaker": "IBM Technology",
-    "guests": [],
-    "primaryTopics": [
-      "agents",
-      "rag",
-      "reasoning",
-      "prompting",
-      "voice ai",
-      "enterprise ai"
-    ],
-    "secondaryTopics": [],
-    "modelsMentioned": [
-      "openai"
-    ],
-    "summary": "Visit Mixture of Experts podcast page to get more AI content → https://ibm.biz/~JFNZ58yBa Should you trust an AI agent like a spouse or like a new hire? This week on Mixture of Experts, host David Zax is joined by Olivia Buzek, Volkmar Uhlig and Aaron Baughman.",
-    "stance": "analysis",
-    "transcriptSource": "none",
-    "transcriptStatus": "disabled",
-    "transcriptSnippet": "",
-    "summarySource": "heuristic-metadata",
-    "processingStatus": "partial",
-    "notes": "Captions are disabled for this video.",
-    "relatedChannels": [
-      {
-        "slug": "langchain",
-        "name": "LangChain",
-        "overlapTopics": [
-          "agents",
-          "rag",
-          "reasoning",
-          "voice ai"
-        ]
-      },
-      {
-        "slug": "andrej-karpathy",
-        "name": "Andrej Karpathy",
-        "overlapTopics": [
-          "agents",
-          "rag",
-          "reasoning",
-          "prompting"
-        ]
-      },
-      {
-        "slug": "the-ai-advantage",
-        "name": "The AI Advantage",
-        "overlapTopics": [
-          "agents",
-          "rag",
-          "prompting"
         ]
       }
     ]
@@ -1750,16 +1746,6 @@
         ]
       },
       {
-        "slug": "ibm-technology",
-        "name": "IBM Technology",
-        "overlapTopics": [
-          "agents",
-          "rag",
-          "reasoning",
-          "evaluation"
-        ]
-      },
-      {
         "slug": "the-ai-advantage",
         "name": "The AI Advantage",
         "overlapTopics": [
@@ -1767,6 +1753,16 @@
           "rag",
           "evaluation",
           "closed models"
+        ]
+      },
+      {
+        "slug": "matt-wolfe",
+        "name": "Matt Wolfe",
+        "overlapTopics": [
+          "agents",
+          "evaluation",
+          "closed models",
+          "voice ai"
         ]
       }
     ]
@@ -2461,20 +2457,18 @@
         ]
       },
       {
-        "slug": "ibm-technology",
-        "name": "IBM Technology",
-        "overlapTopics": [
-          "reasoning",
-          "voice ai",
-          "coding"
-        ]
-      },
-      {
         "slug": "matt-wolfe",
         "name": "Matt Wolfe",
         "overlapTopics": [
           "closed models",
           "voice ai",
+          "coding"
+        ]
+      },
+      {
+        "slug": "ibm-technology",
+        "name": "IBM Technology",
+        "overlapTopics": [
           "coding"
         ]
       }
@@ -2524,8 +2518,8 @@
         "overlapTopics": [
           "agents",
           "rag",
-          "reasoning",
-          "prompting"
+          "prompting",
+          "evaluation"
         ]
       },
       {
@@ -2582,8 +2576,8 @@
     "notes": "Captions are disabled for this video.",
     "relatedChannels": [
       {
-        "slug": "ibm-technology",
-        "name": "IBM Technology",
+        "slug": "langchain",
+        "name": "LangChain",
         "overlapTopics": [
           "reasoning",
           "evaluation",
@@ -2592,10 +2586,9 @@
         ]
       },
       {
-        "slug": "langchain",
-        "name": "LangChain",
+        "slug": "ibm-technology",
+        "name": "IBM Technology",
         "overlapTopics": [
-          "reasoning",
           "evaluation",
           "coding",
           "tutorial"
@@ -2652,9 +2645,9 @@
         "name": "IBM Technology",
         "overlapTopics": [
           "rag",
-          "reasoning",
           "prompting",
-          "evaluation"
+          "evaluation",
+          "open-source models"
         ]
       },
       {
@@ -2721,8 +2714,8 @@
         "overlapTopics": [
           "agents",
           "rag",
-          "reasoning",
-          "prompting"
+          "prompting",
+          "evaluation"
         ]
       },
       {
@@ -2786,9 +2779,9 @@
         "name": "IBM Technology",
         "overlapTopics": [
           "rag",
-          "reasoning",
           "prompting",
-          "evaluation"
+          "evaluation",
+          "coding"
         ]
       },
       {
@@ -2845,8 +2838,8 @@
     "notes": "",
     "relatedChannels": [
       {
-        "slug": "ibm-technology",
-        "name": "IBM Technology",
+        "slug": "langchain",
+        "name": "LangChain",
         "overlapTopics": [
           "rag",
           "reasoning",
@@ -2855,13 +2848,12 @@
         ]
       },
       {
-        "slug": "langchain",
-        "name": "LangChain",
+        "slug": "ibm-technology",
+        "name": "IBM Technology",
         "overlapTopics": [
           "rag",
-          "reasoning",
           "evaluation",
-          "voice ai"
+          "coding"
         ]
       },
       {
@@ -2907,8 +2899,8 @@
     "notes": "",
     "relatedChannels": [
       {
-        "slug": "ibm-technology",
-        "name": "IBM Technology",
+        "slug": "langchain",
+        "name": "LangChain",
         "overlapTopics": [
           "agents",
           "rag",
@@ -2917,13 +2909,13 @@
         ]
       },
       {
-        "slug": "langchain",
-        "name": "LangChain",
+        "slug": "ibm-technology",
+        "name": "IBM Technology",
         "overlapTopics": [
           "agents",
           "rag",
-          "reasoning",
-          "evaluation"
+          "evaluation",
+          "coding"
         ]
       },
       {
