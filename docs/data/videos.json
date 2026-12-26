@@ -432,33 +432,45 @@
     "guests": [],
     "primaryTopics": [
       "agents",
+      "rag",
       "prompting",
       "closed models",
-      "automation",
-      "tutorial"
+      "voice ai",
+      "automation"
     ],
     "secondaryTopics": [],
     "modelsMentioned": [
       "chatgpt",
+      "claude",
       "gemini"
     ],
-    "summary": "Join The AI Advantage Club https://joinaiaclub.com/igor Gemini Notebook (formerly NotebookLM) lets you ask questions about your own documents, articles and YouTube videos. I'll show you how to get started, check your answers against the original sources and turn your research into podcasts and videos.",
-    "stance": "tutorial",
-    "transcriptSource": "none",
-    "transcriptStatus": "disabled",
-    "transcriptSnippet": "",
-    "summarySource": "heuristic-metadata",
-    "processingStatus": "partial",
-    "notes": "Captions are disabled for this video.",
+    "summary": "So, a friend of mine is a lawyer and he uses Gemini notebook for his cases. What he does is upload all the files into a notebook and then ask questions like, \"What would the judge ask me here?",
+    "stance": "interview",
+    "transcriptSource": "youtube-captions",
+    "transcriptStatus": "ok",
+    "transcriptSnippet": "So, a friend of mine is a lawyer and he uses Gemini notebook for his cases. What he does is upload all the files into a notebook and then ask questions like, \"What would the judge ask me here?",
+    "summarySource": "heuristic-transcript",
+    "processingStatus": "ok",
+    "notes": "",
     "relatedChannels": [
       {
         "slug": "andrej-karpathy",
         "name": "Andrej Karpathy",
         "overlapTopics": [
           "agents",
+          "rag",
           "prompting",
+          "closed models"
+        ]
+      },
+      {
+        "slug": "langchain",
+        "name": "LangChain",
+        "overlapTopics": [
+          "agents",
+          "rag",
           "closed models",
-          "automation"
+          "voice ai"
         ]
       },
       {
@@ -468,16 +480,7 @@
           "agents",
           "prompting",
           "closed models",
-          "tutorial"
-        ]
-      },
-      {
-        "slug": "ibm-technology",
-        "name": "IBM Technology",
-        "overlapTopics": [
-          "agents",
-          "prompting",
-          "tutorial"
+          "voice ai"
         ]
       }
     ]
@@ -2466,10 +2469,11 @@
         ]
       },
       {
-        "slug": "ibm-technology",
-        "name": "IBM Technology",
+        "slug": "the-ai-advantage",
+        "name": "The AI Advantage",
         "overlapTopics": [
-          "coding"
+          "closed models",
+          "voice ai"
         ]
       }
     ]
@@ -2848,21 +2852,22 @@
         ]
       },
       {
+        "slug": "the-ai-advantage",
+        "name": "The AI Advantage",
+        "overlapTopics": [
+          "rag",
+          "evaluation",
+          "voice ai",
+          "automation"
+        ]
+      },
+      {
         "slug": "ibm-technology",
         "name": "IBM Technology",
         "overlapTopics": [
           "rag",
           "evaluation",
           "coding"
-        ]
-      },
-      {
-        "slug": "the-ai-advantage",
-        "name": "The AI Advantage",
-        "overlapTopics": [
-          "rag",
-          "evaluation",
-          "automation"
         ]
       }
     ]
