@@ -28,10 +28,10 @@
         "slug": "hugging-face",
         "name": "Hugging Face",
         "overlapTopics": [
+          "reasoning",
           "evaluation",
           "coding",
-          "fine-tuning",
-          "prompting"
+          "fine-tuning"
         ]
       },
       {
@@ -45,11 +45,11 @@
         ]
       },
       {
-        "slug": "the-ai-advantage",
-        "name": "The AI Advantage",
+        "slug": "matt-wolfe",
+        "name": "Matt Wolfe",
         "overlapTopics": [
           "evaluation",
-          "rag",
+          "coding",
           "prompting"
         ]
       }
@@ -91,16 +91,6 @@
         ]
       },
       {
-        "slug": "the-ai-advantage",
-        "name": "The AI Advantage",
-        "overlapTopics": [
-          "agents",
-          "evaluation",
-          "rag",
-          "tutorial"
-        ]
-      },
-      {
         "slug": "matt-wolfe",
         "name": "Matt Wolfe",
         "overlapTopics": [
@@ -108,6 +98,16 @@
           "evaluation",
           "tutorial",
           "closed models"
+        ]
+      },
+      {
+        "slug": "the-ai-advantage",
+        "name": "The AI Advantage",
+        "overlapTopics": [
+          "agents",
+          "evaluation",
+          "rag",
+          "tutorial"
         ]
       }
     ]
@@ -127,9 +127,9 @@
     "latestThemes": [
       "fine-tuning",
       "open-source models",
-      "agents",
       "coding",
-      "enterprise ai"
+      "agents",
+      "tutorial"
     ],
     "dominantFormats": [
       "analysis"
@@ -141,28 +141,27 @@
         "overlapTopics": [
           "fine-tuning",
           "open-source models",
-          "agents",
-          "coding"
+          "coding",
+          "agents"
         ]
       },
       {
         "slug": "langchain",
         "name": "LangChain",
         "overlapTopics": [
-          "agents",
           "coding",
-          "enterprise ai",
-          "evaluation"
+          "agents",
+          "tutorial",
+          "voice ai"
         ]
       },
       {
         "slug": "matt-wolfe",
         "name": "Matt Wolfe",
         "overlapTopics": [
-          "open-source models",
-          "agents",
           "coding",
-          "evaluation"
+          "agents",
+          "tutorial"
         ]
       }
     ]
@@ -238,8 +237,8 @@
       "agents",
       "news",
       "closed models",
-      "tutorial",
-      "coding"
+      "coding",
+      "prompting"
     ],
     "dominantFormats": [
       "analysis",
@@ -247,32 +246,32 @@
     ],
     "relatedChannels": [
       {
+        "slug": "hugging-face",
+        "name": "Hugging Face",
+        "overlapTopics": [
+          "agents",
+          "news",
+          "coding",
+          "prompting"
+        ]
+      },
+      {
+        "slug": "ibm-technology",
+        "name": "IBM Technology",
+        "overlapTopics": [
+          "agents",
+          "news",
+          "coding",
+          "prompting"
+        ]
+      },
+      {
         "slug": "langchain",
         "name": "LangChain",
         "overlapTopics": [
           "agents",
           "news",
           "closed models",
-          "tutorial"
-        ]
-      },
-      {
-        "slug": "hugging-face",
-        "name": "Hugging Face",
-        "overlapTopics": [
-          "agents",
-          "news",
-          "tutorial",
-          "coding"
-        ]
-      },
-      {
-        "slug": "andrej-karpathy",
-        "name": "Andrej Karpathy",
-        "overlapTopics": [
-          "agents",
-          "closed models",
-          "tutorial",
           "coding"
         ]
       }
@@ -313,22 +312,22 @@
         ]
       },
       {
+        "slug": "matt-wolfe",
+        "name": "Matt Wolfe",
+        "overlapTopics": [
+          "agents",
+          "prompting",
+          "closed models",
+          "tutorial"
+        ]
+      },
+      {
         "slug": "ibm-technology",
         "name": "IBM Technology",
         "overlapTopics": [
           "agents",
           "prompting",
           "rag",
-          "tutorial"
-        ]
-      },
-      {
-        "slug": "langchain",
-        "name": "LangChain",
-        "overlapTopics": [
-          "agents",
-          "rag",
-          "closed models",
           "tutorial"
         ]
       }
